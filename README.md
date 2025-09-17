@@ -31,6 +31,7 @@ This interactive prototype successfully demonstrates a product variant carousel 
 ## Output:
 <img width="923" height="553" alt="Image" src="https://github.com/user-attachments/assets/105e0305-fe96-4736-a104-9453d2808dc0" />
 
+## Screen recording video of Task-3 output:
 https://github.com/user-attachments/assets/fbcd3471-a77d-4f97-b73c-30de0e7cddbe
 
 
